@@ -58,25 +58,4 @@ fajlba is mentheto.
   RMS-szintje. A program a konzolra irja a meresi eredmenyeket.
 - [3] Riport. A konzolon osszesiti a naplot, a grafikont a riport.png
   fajlba menti. A naplo es a riport az aktualis munkamappaba kerul.
-- [0] Kilepes.
-
-## Mappaszerkezet
-~~~
-fft_hangelemzo/
-|-- .gitignore
-|-- AI_USAGE.md
-|-- .vscode/
-|   |-- launch.json
-|   `-- settings.json
-|-- README.md
-|-- requirements.txt
-`-- src/
-    |-- config.py
-    |-- audio_input.py
-    |-- signal_processor.py
-    |-- logger.py
-    |-- file_analyzer.py
-    |-- main.py
-    `-- riport.py
-~~~
 
