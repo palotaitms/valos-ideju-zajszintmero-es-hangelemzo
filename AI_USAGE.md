@@ -1,4 +1,4 @@
-# AI használati nyilatkozat
+# AI használati nyilatkozat 
 
 **Projekt neve** - Valós idejű zajszintmérő és hangfrekvencia-elemző
 
